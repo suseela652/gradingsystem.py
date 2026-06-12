@@ -13,8 +13,6 @@ def get_grade(marks):
         return "D"
     else:
         return "F"
-
-
 try:
     marks = float(input("Enter your marks (0-100): "))
     grade = get_grade(marks)
